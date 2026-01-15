@@ -33,8 +33,8 @@ createRoot(document.getElementById('root')!).render(
         solana: {
           rpcs: {
             'solana:mainnet': {
-              rpc: createSolanaRpc('https://api.mainnet-beta.solana.com'), // or your custom RPC endpoint
-              rpcSubscriptions: createSolanaRpcSubscriptions('wss://api.mainnet-beta.solana.com') // or your custom RPC endpoint
+              rpc: createSolanaRpc('https://api.mainnet-beta.solana.com'),
+              rpcSubscriptions: createSolanaRpcSubscriptions('wss://api.mainnet-beta.solana.com')
             }
           }
         },
@@ -45,7 +45,7 @@ createRoot(document.getElementById('root')!).render(
         loginMethods: ['wallet', 'email'],
         externalWallets: {
           solana: {
-            connectors: toSolanaWalletConnectors() // For detecting EOA browser wallets
+            connectors: toSolanaWalletConnectors()
           }
         },
         embeddedWallets: {
